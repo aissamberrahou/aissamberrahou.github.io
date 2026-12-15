@@ -4,6 +4,7 @@ collection: teaching
 order: 6
 type: "Undergraduate course"
 permalink: /teaching/2026-fall-csharp-programming
+translation: /fr/teaching/2026-fall-csharp-programming
 venue: "Ensias, Mohammed V University"
 date: 2026-09-05
 location: "Rabat, Morocco"

@@ -205,3 +205,17 @@ html[data-theme="dark"] {
   .page__footer-follow a,
   .page__footer-follow i { color: #c9d3e2; }
 }
+
+/* ---------- Language switch (FR / EN) ---------- */
+.greedy-nav .lang-switch a {
+  font-size: 0.8em;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 0.15em 0.6em;
+  margin-left: 0.6em;
+  border: 1.5px solid $ensias-navy;
+  border-radius: 4px;
+  &:before { display: none; }
+  &:hover { background: $ensias-navy; color: #fff; }
+}
+html[data-theme="dark"] .greedy-nav .lang-switch a { border-color: #fff; }

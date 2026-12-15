@@ -1,0 +1,15 @@
+---
+layout: archive
+title: "Enseignement"
+permalink: /fr/teaching/
+lang: fr
+translation: /teaching/
+author_profile: true
+---
+
+{% include base_path %}
+
+{% assign courses = site.teaching_fr | sort: "order", "last" %}
+{% for post in courses %}
+  {% include archive-single.html %}
+{% endfor %}

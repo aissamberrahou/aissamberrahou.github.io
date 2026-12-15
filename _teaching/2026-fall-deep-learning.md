@@ -3,6 +3,7 @@ title: "Deep learning"
 collection: teaching
 order: 2
 permalink: /teaching/2026-fall-deep-learning
+translation: /fr/teaching/2026-fall-deep-learning
 date: 2026-10-01
 location: "Rabat, Morocco"
 ---

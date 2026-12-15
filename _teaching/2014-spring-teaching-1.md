@@ -3,6 +3,7 @@ title: "Machine learning"
 collection: teaching
 order: 1
 permalink: /teaching/2014-spring-teaching-1
+translation: /fr/teaching/2014-spring-teaching-1
 date: 2021-01-01
 location: "Rabat, Morocco"
 ---

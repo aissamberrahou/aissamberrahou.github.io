@@ -4,6 +4,7 @@ collection: teaching
 order: 4
 type: "Graduate course"
 permalink: /teaching/2026-fall-edge-ai
+translation: /fr/teaching/2026-fall-edge-ai
 venue: "Ensias, Mohammed V University"
 date: 2026-11-01
 location: "Rabat, Morocco"

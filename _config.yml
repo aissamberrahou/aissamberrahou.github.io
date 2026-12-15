@@ -30,6 +30,7 @@ author:
   bio              : ""
   location         : #URL
   employer         : "ENSIAS, Mohammed V university"
+  employer_fr      : "ENSIAS, Université Mohammed V de Rabat"
   uri              : # URL
   email            : "aissam.berrahou@ensias.um5.ac.ma" 
 
@@ -228,6 +229,9 @@ collections:
   teaching:
     output: true
     permalink: /:collection/:path/
+  teaching_fr:            # French versions of the courses (/fr/teaching/...)
+    output: true
+    permalink: /fr/teaching/:path/
   publications:
     output: true
     permalink: /:collection/:path/
@@ -268,6 +272,23 @@ defaults:
       author_profile: true
       share: true
       comments: true
+      lang: en
+  # _teaching_fr (French versions of the courses)
+  - scope:
+      path: ""
+      type: teaching_fr
+    values:
+      layout: single
+      author_profile: true
+      share: true
+      comments: true
+      lang: fr
+  # French pages (_pages/fr)
+  - scope:
+      path: "_pages/fr"
+      type: pages
+    values:
+      lang: fr
   # _publications
   - scope:
       path: ""

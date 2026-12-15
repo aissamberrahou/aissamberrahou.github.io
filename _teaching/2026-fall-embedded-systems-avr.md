@@ -4,6 +4,7 @@ collection: teaching
 order: 5
 type: "Undergraduate course"
 permalink: /teaching/2026-fall-embedded-systems-avr
+translation: /fr/teaching/2026-fall-embedded-systems-avr
 venue: "Ensias, Mohammed V University"
 date: 2026-09-10
 location: "Rabat, Morocco"

@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "About me"
+translation: /fr/
 author_profile: true
 redirect_from: 
   - /about/

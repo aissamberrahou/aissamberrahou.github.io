@@ -2,6 +2,17 @@
 
 <!-- start custom head snippets -->
 
+{% if page.translation %}
+<!-- Language versions of this page (English / French) -->
+{% if page.lang == "fr" %}
+<link rel="alternate" hreflang="fr" href="{{ site.url }}{{ page.url }}">
+<link rel="alternate" hreflang="en" href="{{ site.url }}{{ page.translation }}">
+{% else %}
+<link rel="alternate" hreflang="en" href="{{ site.url }}{{ page.url }}">
+<link rel="alternate" hreflang="fr" href="{{ site.url }}{{ page.translation }}">
+{% endif %}
+{% endif %}
+
 {% if site.ensias_style == "ensias_pro" %}
 <!-- Fonts for the professional ENSIAS style -->
 <link rel="preconnect" href="https://fonts.googleapis.com">

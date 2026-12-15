@@ -62,9 +62,9 @@
 </head>
 <body oncontextmenu="return false;">
 <header>
-  <a href="/">Home</a>
-  <a href="/publications/">Publications</a>
-  <a href="/teaching/">Teaching</a>
+  <a id="navHome" href="/">Home</a>
+  <a id="navPub" href="/publications/">Publications</a>
+  <a id="navTeach" href="/teaching/">Teaching</a>
   <a id="back" href="/teaching/">&larr; Retour au cours</a>
   <span class="title" id="title">Chargement…</span>
   <button id="zoomOut" class="pdfonly" title="Zoom arrière">&minus;</button>
@@ -125,7 +125,18 @@
 
   var docOk = /^[A-Za-z0-9_\-]+$/.test(doc);
   if (!course || !docOk) { msg.textContent = "Document introuvable."; titleEl.textContent = ""; return; }
-  document.getElementById("back").href = course.back;
+  // French pages add &l=fr to their links: the header and the back link then go to the French site.
+  if (params.get("l") === "fr") {
+    document.documentElement.lang = "fr";
+    document.getElementById("back").href = "/fr" + course.back;
+    var nh = document.getElementById("navHome"), np = document.getElementById("navPub"), nt = document.getElementById("navTeach");
+    nh.href = "/fr/"; nh.textContent = "Accueil";
+    np.href = "/fr/publications/";
+    nt.href = "/fr/teaching/"; nt.textContent = "Enseignement";
+  } else {
+    document.getElementById("back").href = course.back;
+    document.getElementById("back").innerHTML = "&larr; Back to the course";
+  }
   titleEl.textContent = title || doc.replace(/_/g, " ");
   document.title = (title || "Document") + " — Aissam Berrahou";
   if (type === "pdf") document.body.classList.add("pdf");

@@ -15,7 +15,18 @@ main:
     url: /publications/
 
   - title: "Teaching"
-    url: /teaching/    
+    url: /teaching/
+
+# French menu, used on pages with lang: fr
+main_fr:
+  - title: "Accueil"
+    url: /fr/
+
+  - title: "Publications"
+    url: /fr/publications/
+
+  - title: "Enseignement"
+    url: /fr/teaching/    
     
         
     

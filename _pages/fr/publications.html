@@ -1,0 +1,42 @@
+---
+layout: archive
+title: "Publications"
+permalink: /fr/publications/
+lang: fr
+translation: /publications/
+author_profile: true
+---
+
+{% if site.author.googlescholar %}
+  <div class="wordwrap">Vous pouvez aussi retrouver mes articles sur <a href="{{site.author.googlescholar}}">mon profil Google Scholar</a>.</div>
+{% endif %}
+
+{% include base_path %}
+
+{% comment %} Publications keep their original (English) titles; only the section titles are translated. {% endcomment %}
+{% assign category_titles_fr = "books:Livres|manuscripts:Articles de revues|conferences:Communications dans des conférences" | split: "|" %}
+
+{% if site.publication_category %}
+  {% for category in site.publication_category  %}
+    {% assign title_fr = category[1].title %}
+    {% for pair in category_titles_fr %}
+      {% assign kv = pair | split: ":" %}
+      {% if kv[0] == category[0] %}{% assign title_fr = kv[1] %}{% endif %}
+    {% endfor %}
+    {% assign title_shown = false %}
+    {% for post in site.publications reversed %}
+      {% if post.category != category[0] %}
+        {% continue %}
+      {% endif %}
+      {% unless title_shown %}
+        <h2>{{ title_fr }}</h2><hr />
+        {% assign title_shown = true %}
+      {% endunless %}
+      {% include archive-single.html %}
+    {% endfor %}
+  {% endfor %}
+{% else %}
+  {% for post in site.publications reversed %}
+    {% include archive-single.html %}
+  {% endfor %}
+{% endif %}

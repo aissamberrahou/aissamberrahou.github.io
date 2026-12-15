@@ -3,6 +3,7 @@ title: "Model-driven engineering (IDM/MDA)"
 collection: teaching
 order: 3
 permalink: /teaching/2026-fall-model-driven-engineering
+translation: /fr/teaching/2026-fall-model-driven-engineering
 date: 2021-09-20
 location: "Rabat, Morocco"
 ---

@@ -4,6 +4,7 @@ collection: teaching
 order: 7
 type: "Graduate course"
 permalink: /teaching/2026-fall-advanced-computer-vision
+translation: /fr/teaching/2026-fall-advanced-computer-vision
 venue: "Ensias, Mohammed V University"
 date: 2026-09-15
 location: "Rabat, Morocco"
