@@ -8,7 +8,7 @@ date: 2021-01-01
 location: "Rabat, Maroc"
 ---
 
-Ce cours d'introduction au machine learning couvre les principales méthodes supervisées (KNN, régression linéaire, SVM), la validation et l'évaluation d'un modèle, ainsi que les principales méthodes de clustering (K-means, classification hiérarchique ascendante, DBSCAN). Chaque cours est accompagné d'un TP pratique en Python avec scikit-learn.
+Ce cours d'introduction au machine learning couvre les principales méthodes supervisées (KNN, régression, SVM), la validation et l'évaluation d'un modèle, ainsi que les principales méthodes de clustering (K-means, classification hiérarchique ascendante, DBSCAN). Chaque cours est accompagné d'un TP pratique en Python avec scikit-learn.
 
 ## Description
 
@@ -58,7 +58,7 @@ Les slides s'affichent dans une liseuse en ligne, en lecture seule.
 |-|-|-|
 |1|Introduction au machine learning|[Slides](/viewer/?d=bWx8TGVjdHVyZTFfSW50cm9kdWN0aW9ufHBkZnxDb3VycyAxIOKAlCBJbnRyb2R1Y3Rpb24gYXUgbWFjaGluZSBsZWFybmluZw&l=fr)|
 |2|Validation et évaluation des modèles|[Slides](/viewer/?d=bWx8TGVjdHVyZTJfVmFsaWRhdGlvbnxwZGZ8Q291cnMgMiDigJQgVmFsaWRhdGlvbiBldCDDqXZhbHVhdGlvbg&l=fr)|
-|3|Régression linéaire|[Slides](/viewer/?d=bWx8TGVjdHVyZTNfUmVncmVzc2lvbnxwZGZ8Q291cnMgMyDigJQgUsOpZ3Jlc3Npb24gbGluw6lhaXJl&l=fr)|
+|3|Régression|[Slides](/viewer/?d=bWx8TGVjdHVyZTNfUmVncmVzc2lvbnxwZGZ8Q291cnMgMyDigJQgUsOpZ3Jlc3Npb24&l=fr)|
 |4|K plus proches voisins (KNN)|[Slides](/viewer/?d=bWx8TGVjdHVyZTRfS05OfHBkZnxDb3VycyA0IOKAlCBLIHBsdXMgcHJvY2hlcyB2b2lzaW5zIChLTk4p&l=fr)|
 |5|Machines à vecteurs de support (SVM)|[Slides](/viewer/?d=bWx8TGVjdHVyZTVfU1ZNfHBkZnxDb3VycyA1IOKAlCBNYWNoaW5lcyDDoCB2ZWN0ZXVycyBkZSBzdXBwb3J0IChTVk0p&l=fr)|
 |6|Clustering avec K-means|[Slides](/viewer/?d=bWx8TGVjdHVyZTZfS01lYW5zfHBkZnxDb3VycyA2IOKAlCBDbHVzdGVyaW5nIGF2ZWMgSy1tZWFucw&l=fr)|
@@ -73,7 +73,7 @@ Les TP sont des notebooks Jupyter, affichés dans une liseuse en ligne, en lectu
 |-|-|-|
 |1|Introduction au machine learning : bases de NumPy, un modèle jouet ŷ = w·x, exploration d'Iris, un premier KNN et un premier K-means|[TP 1](/viewer/?d=bWx8VFBfMV9JbnRyb2R1Y3Rpb258bmJ8VFAgMSDigJQgSW50cm9kdWN0aW9uIGF1IG1hY2hpbmUgbGVhcm5pbmc&l=fr)|
 |2|Validation et évaluation : métriques à la main, classes déséquilibrées, courbe ROC pas à pas, hold-out et k plis sur Breast Cancer, seuil de décision|[TP 2](/viewer/?d=bWx8VFBfMl9WYWxpZGF0aW9ufG5ifFRQIDIg4oCUIFZhbGlkYXRpb24gZXQgw6l2YWx1YXRpb24&l=fr)|
-|3|Régression linéaire : moindres carrés à la main, descente de gradient, régression simple et multiple sur Diabetes, résidus, surapprentissage polynomial|[TP 3](/viewer/?d=bWx8VFBfM19SZWdyZXNzaW9ufG5ifFRQIDMg4oCUIFLDqWdyZXNzaW9uIGxpbsOpYWlyZQ&l=fr)|
+|3|Régression : moindres carrés à la main, descente de gradient, régression simple et multiple sur Diabetes, résidus, surapprentissage polynomial|[TP 3](/viewer/?d=bWx8VFBfM19SZWdyZXNzaW9ufG5ifFRQIDMg4oCUIFLDqWdyZXNzaW9u&l=fr)|
 |4|K plus proches voisins : distances et vote, Iris, choix de *k* par validation croisée, frontières de décision, normalisation sur Wine|[TP 4](/viewer/?d=bWx8VFBfNF9LTk58bmJ8VFAgNCDigJQgSyBwbHVzIHByb2NoZXMgdm9pc2lucw&l=fr)|
 |5|Machines à vecteurs de support : hyperplan et marge, marge souple et *C*, astuce du noyau, noyau RBF sur `make_moons`, Breast Cancer|[TP 5](/viewer/?d=bWx8VFBfNV9TVk18bmJ8VFAgNSDigJQgTWFjaGluZXMgw6AgdmVjdGV1cnMgZGUgc3VwcG9ydA&l=fr)|
 |6|K-means : l'algorithme pas à pas, minima locaux, méthode du coude et silhouette sur Iris, `init` et `n_init`|[TP 6](/viewer/?d=bWx8VFBfNl9LTWVhbnN8bmJ8VFAgNiDigJQgSy1tZWFucw&l=fr)|

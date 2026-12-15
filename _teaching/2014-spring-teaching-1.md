@@ -8,7 +8,7 @@ date: 2021-01-01
 location: "Rabat, Morocco"
 ---
 
-This introductory machine learning course covers the main supervised methods (KNN, linear regression, SVM), how to validate and evaluate a model, and the main clustering methods (K-means, hierarchical agglomerative clustering, DBSCAN). Every lecture comes with a hands-on lab in Python and scikit-learn.
+This introductory machine learning course covers the main supervised methods (KNN, regression, SVM), how to validate and evaluate a model, and the main clustering methods (K-means, hierarchical agglomerative clustering, DBSCAN). Every lecture comes with a hands-on lab in Python and scikit-learn.
 
 
 
@@ -60,7 +60,7 @@ Lectures are available as slides (in French), displayed in a read-only online vi
 |-|-|-|
 |1|Introduction to machine learning|[Slides](/viewer/?d=bWx8TGVjdHVyZTFfSW50cm9kdWN0aW9ufHBkZnxMZWN0dXJlIDEg4oCUIEludHJvZHVjdGlvbiB0byBtYWNoaW5lIGxlYXJuaW5n)|
 |2|Model validation and evaluation|[Slides](/viewer/?d=bWx8TGVjdHVyZTJfVmFsaWRhdGlvbnxwZGZ8TGVjdHVyZSAyIOKAlCBNb2RlbCB2YWxpZGF0aW9uIGFuZCBldmFsdWF0aW9u)|
-|3|Linear regression|[Slides](/viewer/?d=bWx8TGVjdHVyZTNfUmVncmVzc2lvbnxwZGZ8TGVjdHVyZSAzIOKAlCBMaW5lYXIgcmVncmVzc2lvbg)|
+|3|Regression|[Slides](/viewer/?d=bWx8TGVjdHVyZTNfUmVncmVzc2lvbnxwZGZ8TGVjdHVyZSAzIOKAlCBSZWdyZXNzaW9u)|
 |4|K-nearest neighbours (KNN)|[Slides](/viewer/?d=bWx8TGVjdHVyZTRfS05OfHBkZnxMZWN0dXJlIDQg4oCUIEstbmVhcmVzdCBuZWlnaGJvdXJzIChLTk4p)|
 |5|Support vector machines (SVM)|[Slides](/viewer/?d=bWx8TGVjdHVyZTVfU1ZNfHBkZnxMZWN0dXJlIDUg4oCUIFN1cHBvcnQgdmVjdG9yIG1hY2hpbmVzIChTVk0p)|
 |6|Clustering with K-means|[Slides](/viewer/?d=bWx8TGVjdHVyZTZfS01lYW5zfHBkZnxMZWN0dXJlIDYg4oCUIENsdXN0ZXJpbmcgd2l0aCBLLW1lYW5z)|
@@ -75,7 +75,7 @@ Labs are Jupyter notebooks (in French), displayed in a read-only online viewer. 
 |-|-|-|
 |1|Introduction to machine learning: NumPy basics, a toy model ŷ = w·x, exploring Iris, a first KNN and a first K-means|[Lab 1](/viewer/?d=bWx8VFBfMV9JbnRyb2R1Y3Rpb258bmJ8TGFiIDEg4oCUIEludHJvZHVjdGlvbiB0byBtYWNoaW5lIGxlYXJuaW5n)|
 |2|Validation and evaluation: metrics by hand, imbalanced classes, ROC curve step by step, hold-out and k-fold on Breast Cancer, decision threshold|[Lab 2](/viewer/?d=bWx8VFBfMl9WYWxpZGF0aW9ufG5ifExhYiAyIOKAlCBWYWxpZGF0aW9uIGFuZCBldmFsdWF0aW9u)|
-|3|Linear regression: least squares by hand, gradient descent, simple and multiple regression on Diabetes, residuals, polynomial overfitting|[Lab 3](/viewer/?d=bWx8VFBfM19SZWdyZXNzaW9ufG5ifExhYiAzIOKAlCBMaW5lYXIgcmVncmVzc2lvbg)|
+|3|Regression: least squares by hand, gradient descent, simple and multiple regression on Diabetes, residuals, polynomial overfitting|[Lab 3](/viewer/?d=bWx8VFBfM19SZWdyZXNzaW9ufG5ifExhYiAzIOKAlCBSZWdyZXNzaW9u)|
 |4|K-nearest neighbours: distances and vote, Iris, choosing *k* by cross-validation, decision boundaries, scaling on Wine|[Lab 4](/viewer/?d=bWx8VFBfNF9LTk58bmJ8TGFiIDQg4oCUIEstbmVhcmVzdCBuZWlnaGJvdXJz)|
 |5|Support vector machines: hyperplane and margin, soft margin and *C*, kernel trick, RBF kernel on `make_moons`, Breast Cancer|[Lab 5](/viewer/?d=bWx8VFBfNV9TVk18bmJ8TGFiIDUg4oCUIFN1cHBvcnQgdmVjdG9yIG1hY2hpbmVz)|
 |6|K-means: the algorithm step by step, local minima, elbow method and silhouette on Iris, `init` and `n_init`|[Lab 6](/viewer/?d=bWx8VFBfNl9LTWVhbnN8bmJ8TGFiIDYg4oCUIEstbWVhbnM)|
