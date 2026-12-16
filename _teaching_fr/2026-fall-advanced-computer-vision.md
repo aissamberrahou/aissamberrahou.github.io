@@ -16,6 +16,15 @@ Ce cours fait suite au cours de deep learning et couvre les trois grandes tâche
 - Python, NumPy, algèbre linéaire
 
 ## Cours
+### Polycopié
+
+Le polycopié s'affiche dans un lecteur en ligne, en lecture seule.
+
+| Document | Description | Lien |
+|:---|:---|:---|
+| Polycopié | 5 chapitres (81 pages) avec exemples, code Keras, exercices corrigés et bibliographie | [PDF](/viewer/?d=Y3YtY291cnNlfFBvbHljb3BpZV9WaXNpb25fQXZhbmNlZXxwZGZ8VmlzaW9uIHBhciBvcmRpbmF0ZXVyIGF2YW5jw6llIOKAlCBwb2x5Y29wacOp&l=fr) |
+
+### Supports de cours
 
 Les supports et les tutoriels s'affichent dans un lecteur en ligne, en lecture seule.
 

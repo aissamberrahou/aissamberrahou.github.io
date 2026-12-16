@@ -16,6 +16,15 @@ This course follows on from the deep learning course and covers the three core t
 - Python, NumPy, linear algebra
 
 ## Lectures
+### Course notes
+
+The course notes (in French) are displayed in a read-only online viewer.
+
+| Document | Description | Link |
+|:---|:---|:---|
+| Course notes (polycopié) | 5 chapters (81 pages) with worked examples, Keras code, exercises with solutions and a bibliography | [PDF](/viewer/?d=Y3YtY291cnNlfFBvbHljb3BpZV9WaXNpb25fQXZhbmNlZXxwZGZ8QWR2YW5jZWQgY29tcHV0ZXIgdmlzaW9uIOKAlCBjb3Vyc2Ugbm90ZXM) |
+
+### Slides
 
 Slides and tutorials (in French) are displayed in a read-only online viewer.
 
